@@ -2,3 +2,4 @@ CREATE TABLE students (
 id SERIAL PRIMARY KEY,
 name TEXT NOT NULL
 );
+ALTER TABLE students ADD COLUMN group_name TEXT
